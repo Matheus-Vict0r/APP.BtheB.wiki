@@ -15,6 +15,9 @@ Galeria de imagens: direciona para a pagina que contem as imagens dos grafites d
 
 
 
+TELA DA HISTORIA:
+
+
 ![image](https://github.com/Matheus-Vict0r/APP.BtheB/assets/127435388/3c68ef3a-b22a-47d8-a337-8e02e34c7b5e)
 
 
@@ -24,7 +27,7 @@ Tela com uma imagem central e abaixo a historia do beco do batman sua evolução
 
 
 
-
+TELA DA GALERIA:
 
 
 ![image](https://github.com/Matheus-Vict0r/APP.BtheB/assets/127435388/9c43a7e4-8fc1-4b04-b154-aca0b11d16c1)
@@ -37,7 +40,7 @@ Tela com uma imagem central e abaixo a historia do beco do batman sua evolução
 
 
 
-
+TELA DE LOCALIZAÇÃO:
 
 
 ![image](https://github.com/Matheus-Vict0r/APP.BtheB/assets/127435388/d2ce1a52-32e1-4ebd-9d3a-9845fb40b973)
