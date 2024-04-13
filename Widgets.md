@@ -5,11 +5,17 @@ WIDGETS das Páginas:
 1.	RaisedButton – Esse widget cria um botão com uma elevação quando precionado, ele basicamente é usado pra funções simples e comuns do APP.
 
 dart
+
+
 RaisedButton(
+
   onPressed: () {
+
     // Coloque aqui o código que será executado quando o botão for pressionado
   },
+
   child: Text('Meu Botão'),
+
 ),
 
 
@@ -25,36 +31,59 @@ Vai Conter ná Página: HOME.
 
 dart
 import 'package:flutter/material.dart';
+
 import 'package:google_maps_flutter/google_maps_flutter.dart';
+
 import 'package:location/location.dart';
 
+
 class MapaComLocalizacao extends StatefulWidget {
+
   @override
   _MapaComLocalizacaoState createState() => _MapaComLocalizacaoState();
+
 }
 
 class _MapaComLocalizacaoState extends State<MapaComLocalizacao> {
+
   GoogleMapController mapController;
+
   Location location = new Location();
 
+
   @override
+
   Widget build(BuildContext context) {
+
     return Scaffold(
+
       appBar: AppBar(
+
         title: Text('Mapa com Localização'),
       ),
+
       body: GoogleMap(
+
         onMapCreated: (GoogleMapController controller) {
+
           mapController = controller;
+
         },
         initialCameraPosition: CameraPosition(
+
           target: LatLng(0.0, 0.0),
+
           zoom: 15.0,
         ),
+
         myLocationEnabled: true,
+
       ),
+
     );
+
   }
+
 }
 
 
