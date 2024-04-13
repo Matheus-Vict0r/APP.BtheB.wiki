@@ -9,9 +9,9 @@ Tela inicial de recepção do usuário que contem um botão central que redireci
 Localização: direciona para a pagina da localização do beco do Batman 
 Home: volta para a pagina inicial 
 Galeria de imagens: direciona para a pagina que contem as imagens dos grafites de diversos artistas
-
-
-
+|
+|
+|
 
 
 
@@ -23,9 +23,9 @@ TELA DA HISTORIA:
 
                                                             ESTÁTICA                                                                                        
 Tela com uma imagem central e abaixo a historia do beco do batman sua evolução e seu papel na cultura urbana, contendo na parte inferior um botão home que redireciona para a pagina inicial.
-
-
-
+|
+|
+|
 
 TELA DA GALERIA:
 
@@ -35,9 +35,9 @@ TELA DA GALERIA:
 
                                                             DINÂMICA                                                                                                                  
   Tela de galeria de imagens, com uma coleção diversas dos grafites onde o usuário pode navegar por elas, contendo na parte inferior um botão home que redireciona para a pagina inicial.   
-
-
-
+|
+|
+|
 
 
 TELA DE LOCALIZAÇÃO:
