@@ -95,20 +95,31 @@ Vai conter ná Página: Localização.
 3.	Image – O widget Image é usado para exibir imagens estáticas, como imagens armazenadas localmente no dispositivo ou carregadas da internet
 
 dart
+
 import 'package:flutter/material.dart';
 
+
 class ExemploImagem extends StatelessWidget {
+
   @override
   Widget build(BuildContext context) {
+
     return Scaffold(
+
       appBar: AppBar(
+
         title: Text('Exemplo de Imagem'),
       ),
+
       body: Center(
+
         child: Image.asset(
+
           'assets/imagem_exemplo.png', // Caminho para a imagem no diretório de assets
           width: 200, // Largura da imagem
+
           height: 200, // Altura da imagem
+
         ),
       ),
     );
@@ -129,22 +140,36 @@ Vai conter ná Página: GRAFITES
 4.	Image e Container juntos com a Fit -  A imagem dentro do Container é exibida em tela cheia, cobrindo toda a área disponível na tela do dispositivo. A propriedade "fit" da "DecorationImage" é configurada como "BoxFit.cover", o que significa que a imagem será redimensionada de forma proporcional para preencher completamente a área do Container, garantindo que não haja espaços em branco e mantendo a proporção original da image
 
 dart
+
 import 'package:flutter/material.dart';
 
+
 class ImagemTelaCheia extends StatelessWidget {
+
   @override
+
   Widget build(BuildContext context) {
+
     return Scaffold(
+
       body: Container(
+
         decoration: BoxDecoration(
+
           image: DecorationImage(
+
             image: AssetImage('assets/imagem_tela_cheia.jpg'), // Caminho para a imagem no diretório de assets
             fit: BoxFit.cover, // Ajusta a imagem para cobrir toda a tela
           ),
+
         ),
+
       ),
+
     );
+
   }
+
 }
 
 
@@ -158,26 +183,44 @@ Vai conter ná Página: HOME.
 5.	ImageButton - O widget ImageButton no Flutter é uma maneira de criar um botão que exibe uma imagem em vez de texto. Ele permite que você associe uma ação a ser executada quando a imagem do botão é pressionada.
 
 dart
+
 import 'package:flutter/material.dart';
 
+
 class ImageButtonExample extends StatelessWidget {
+
   @override
+
   Widget build(BuildContext context) {
+
     return Scaffold(
+
       appBar: AppBar(
+
         title: Text('Exemplo de ImageButton'),
+
       ),
+
       body: Center(
+
         child: ImageButton(
+
           onPressed: () {
+
             // Ação a ser executada quando o botão for pressionado
             print('Botão de imagem pressionado!');
           },
+
           child: Image.asset('assets/botao_imagem.png'),
+
         ),
+
       ),
+
     );
+
   }
+
 } 
 
 
@@ -191,23 +234,40 @@ Vai conter ná Página: EM TODAS ELAS.
 6.	Text – O widget Text no Flutter é utilizado para exibir um texto na interface do aplicativo. Ele permite que você personalize o estilo, tamanho, cor e alinhamento do texto de acordo com as necessidades do design
 
 dart
+
 import 'package:flutter/material.dart';
 
+
 class TextExample extends StatelessWidget {
+
   @override
+
   Widget build(BuildContext context) {
+
     return Scaffold(
+
       appBar: AppBar(
+
         title: Text('Exemplo de Texto'),
+
       ),
+
       body: Center(
+
         child: Text(
+
           'Olá, mundo!',
+
           style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
+
         ),
+
       ),
+
     );
+
   }
+
 }
 
 
