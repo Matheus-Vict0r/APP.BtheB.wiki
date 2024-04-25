@@ -1,143 +1,54 @@
 WIDGETS das Páginas:
 
 
-
-1.	RaisedButton – Esse widget cria um botão com uma elevação quando precionado, ele basicamente é usado pra funções simples e comuns do APP.
-
-dart
-
-
-RaisedButton(
-
-  onPressed: () {
-
-    // Coloque aqui o código que será executado quando o botão for pressionado
-  },
-
-  child: Text('Meu Botão'),
-
-),
-
-
-Vai Conter ná Página: HOME.
-
-
-
-
-2.	Google_maps_flutter e location – O pacote Google_maps_flutter é uma biblioteca oficial da plataforma google que permite integrar mapas do Google Maps em um aplicativo Flutter.
-
- O location  fornece acesso aos serviços de localização do dispositivo, com isso é possivel obter a localização atual do dispositivo (laditudi e longitude), monitorar mudanças na localização e solicitar permições de acesso á localização do úsuario
-
-
-dart
-import 'package:flutter/material.dart';
-
-import 'package:google_maps_flutter/google_maps_flutter.dart';
-
-import 'package:location/location.dart';
-
-
-class MapaComLocalizacao extends StatefulWidget {
-
-  @override
-  _MapaComLocalizacaoState createState() => _MapaComLocalizacaoState();
-
-}
-
-class _MapaComLocalizacaoState extends State<MapaComLocalizacao> {
-
-  GoogleMapController mapController;
-
-  Location location = new Location();
-
-
-  @override
-
-  Widget build(BuildContext context) {
-
-    return Scaffold(
-
-      appBar: AppBar(
-
-        title: Text('Mapa com Localização'),
-      ),
-
-      body: GoogleMap(
-
-        onMapCreated: (GoogleMapController controller) {
-
-          mapController = controller;
-
-        },
-        initialCameraPosition: CameraPosition(
-
-          target: LatLng(0.0, 0.0),
-
-          zoom: 15.0,
-        ),
-
-        myLocationEnabled: true,
-
-      ),
-
-    );
-
-  }
-
-}
-
-
-Vai conter ná Página: Localização.
-
-
-
-
-3.	Image – O widget Image é usado para exibir imagens estáticas, como imagens armazenadas localmente no dispositivo ou carregadas da internet
-
-dart
+1. BackgroundColor: define a cor de fundo das telas do aplicativo.
 
 import 'package:flutter/material.dart';
-
-
-class ExemploImagem extends StatelessWidget {
-
+void main() => runApp(new MyApp());
+class MyApp extends StatelessWidget {
   @override
-  Widget build(BuildContext context) {
-
-    return Scaffold(
-
-      appBar: AppBar(
-
-        title: Text('Exemplo de Imagem'),
-      ),
-
-      body: Center(
-
-        child: Image.asset(
-
-          'assets/imagem_exemplo.png', // Caminho para a imagem no diretório de assets
-          width: 200, // Largura da imagem
-
-          height: 200, // Altura da imagem
-
+    Widget build(BuildContext context) {
+ 
+      return new MaterialApp(
+        title: 'Testing',
+        home: new Scaffold(
+        //Here you can set what ever background color you need.
+          backgroundColor: Colors.white,
         ),
-      ),
-    );
-  }
+      );
+    }
 }
 
 
+2. Child: utilizado para definir um único widget como "filho" de um widget "pai".
 
-Vai conter ná Página: GRAFITES
+Widget meuLayoutWidget() {
+      return Row(
+        children: [
+          Icon(Icons.home),
+          Icon(Icons.access_time),
+          Icon(Icons.account_balance),
+          Icon(Icons.add_a_photo),
+        ],
+      );
+    }
 
 
+3. Children: utilizado para definir uma lista de widgets.
+
+Widget meuLayoutWidget() {
+      return Column(
+        children: [
+          Icon(Icons.home),
+          Icon(Icons.access_time),
+          Icon(Icons.account_balance),
+          Icon(Icons.add_a_photo),
+        ],
+      );
+    }
 
 
-
-
-
-
-4.	Image e Container juntos com a Fit -  A imagem dentro do Container é exibida em tela cheia, cobrindo toda a área disponível na tela do dispositivo. A propriedade "fit" da "DecorationImage" é configurada como "BoxFit.cover", o que significa que a imagem será redimensionada de forma proporcional para preencher completamente a área do Container, garantindo que não haja espaços em branco e mantendo a proporção original da image
+4. Image e Container juntos com a Fit -  A imagem dentro do Container é exibida em tela cheia, cobrindo toda a área disponível na tela do dispositivo. A propriedade "fit" da "DecorationImage" é configurada como "BoxFit.cover", o que significa que a imagem será redimensionada de forma proporcional para preencher completamente a área do Container, garantindo que não haja espaços em branco e mantendo a proporção original da image
 
 dart
 
@@ -173,14 +84,12 @@ class ImagemTelaCheia extends StatelessWidget {
 }
 
 
-Vai conter ná Página: HOME.
+Vai conter na Página: HOME.
 
 
 
 
-
-
-5.	ImageButton - O widget ImageButton no Flutter é uma maneira de criar um botão que exibe uma imagem em vez de texto. Ele permite que você associe uma ação a ser executada quando a imagem do botão é pressionada.
+5. ImageButton - O widget ImageButton no Flutter é uma maneira de criar um botão que exibe uma imagem em vez de texto. Ele permite que você associe uma ação a ser executada quando a imagem do botão é pressionada.
 
 dart
 
@@ -207,7 +116,7 @@ class ImageButtonExample extends StatelessWidget {
 
           onPressed: () {
 
-            // Ação a ser executada quando o botão for pressionado
+            // Acao a ser executada quando o botão for pressionado
             print('Botão de imagem pressionado!');
           },
 
@@ -225,13 +134,11 @@ class ImageButtonExample extends StatelessWidget {
 
 
 
-Vai conter ná Página: EM TODAS ELAS.
+Vai conter na Página: EM TODAS ELAS.
 
 
 
-
-
-6.	Text – O widget Text no Flutter é utilizado para exibir um texto na interface do aplicativo. Ele permite que você personalize o estilo, tamanho, cor e alinhamento do texto de acordo com as necessidades do design
+6. Text – O widget Text no Flutter é utilizado para exibir um texto na interface do aplicativo. Ele permite que você personalize o estilo, tamanho, cor e alinhamento do texto de acordo com as necessidades do design
 
 dart
 
@@ -270,7 +177,59 @@ class TextExample extends StatelessWidget {
 
 }
 
+Vai conter na Página: EM TODAS ELAS.
 
-Vai conter ná Página: EM TODAS ELAS.
 
+7. ButtonStyle: define o estilo de um botão, determinando sua cor, borda etc.
+
+ElevatedButton(
+                  onPressed: () {
+                    // Add your onPressed code here!
+                  },
+                  child: Text("Login"),
+                  style: ButtonStyle(
+                      backgroundColor: MaterialStateProperty.all<Color>(
+                          AppColors.SecondaryColor),
+                      foregroundColor: MaterialStateProperty.all<Color>(
+                          AppColors.PrimaryColor))),
+
+
+8. BottomNavigation: barra de navegação na parte inferior da tela, usada para ir de uma tela/ secao para outra.
               
+const BottomNavigationBarItem({  
+    @required this.icon,  
+    this.title,  
+    Widget activeIcon,  
+    this.backgroundColor,  
+  })   
+
+
+9. MainAligment: utilizado para alinhar os widget "filhos" em relação ao eixo do widget "pai".
+
+Align(
+  alignment: Alignment.centerRight,
+  child: Text("widget"),
+)
+
+10. IconButton: botão em formato de ícone, podendo adicionar funções para ele ao ser pressionado.
+
+IconButton(
+  icon: const Icon(Icons.favorite, size: 72),
+  onPressed: () {
+    // ...
+  },
+),
+
+11. Icon: exibe um ícone na aplicação, comumente um ícone importado por quem está desenvolvendo a aplicação.
+
+const Row(
+  mainAxisAlignment: MainAxisAlignment.spaceAround,
+  children: <Widget>[
+    Icon(
+      Icons.favorite,
+      color: Colors.pink,
+      size: 24.0,
+      semanticLabel: 'Text to announce in accessibility modes',
+    ),
+  ],
+)
