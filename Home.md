@@ -1,6 +1,8 @@
-     
+    RESULTADO
+
        
-![image](https://github.com/Matheus-Vict0r/APP.BtheB/assets/127435388/0f52dfce-d574-4d97-b584-da0cd0ede50d)
+![4ac8d93f-c443-4681-8c6f-a49011048428](https://github.com/Matheus-Vict0r/APP.BtheB/assets/127435388/d52231a5-62d5-4b8d-98b2-5212958b1601)
+![7734a70a-06bf-4dc1-b890-2111f9788e65](https://github.com/Matheus-Vict0r/APP.BtheB/assets/127435388/1d438e64-d20e-4383-84e8-ceeb3e56bc6b)
                         
                                                             ESTATICA 
 
@@ -54,3 +56,5 @@ Tela com um ícone da localização que ao clicar redireciona para um mapa inter
 
 
 
+![4ac8d93f-c443-4681-8c6f-a49011048428](https://github.com/Matheus-Vict0r/APP.BtheB/assets/127435388/d52231a5-62d5-4b8d-98b2-5212958b1601)
+![7734a70a-06bf-4dc1-b890-2111f9788e65](https://github.com/Matheus-Vict0r/APP.BtheB/assets/127435388/1d438e64-d20e-4383-84e8-ceeb3e56bc6b)
