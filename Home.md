@@ -1,6 +1,7 @@
     RESULTADO
 
-       
+![tela login ](https://github.com/Matheus-Vict0r/APP.BtheB/assets/127435388/5c693074-4e55-4d68-a73f-a3291875d28c)
+![tela log](https://github.com/Matheus-Vict0r/APP.BtheB/assets/127435388/cc0492ad-e625-4ba2-b2be-3abefa38c3b7)     
 ![4ac8d93f-c443-4681-8c6f-a49011048428](https://github.com/Matheus-Vict0r/APP.BtheB/assets/127435388/d52231a5-62d5-4b8d-98b2-5212958b1601)
 ![7734a70a-06bf-4dc1-b890-2111f9788e65](https://github.com/Matheus-Vict0r/APP.BtheB/assets/127435388/1d438e64-d20e-4383-84e8-ceeb3e56bc6b)
                         
