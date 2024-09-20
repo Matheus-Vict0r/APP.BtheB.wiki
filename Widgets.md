@@ -236,7 +236,7 @@ const Row(
 
 12. Botão utilizado juntamente com a função de levar para site externo. com o Launch  
   
-
+```
   SizedBox(height: 60, width: 10,), 
     ElevatedButton(
       child: Text('Instagram do Beco'),
@@ -245,3 +245,4 @@ const Row(
          launch('https://www.instagram.com/becodobatman.oficial/');
       },
     )
+```
