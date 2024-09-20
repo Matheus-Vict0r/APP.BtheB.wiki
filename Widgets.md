@@ -2,7 +2,7 @@ WIDGETS das Páginas:
 
 
 1. BackgroundColor: define a cor de fundo das telas do aplicativo.
-
+```
 import 'package:flutter/material.dart';
 void main() => runApp(new MyApp());
 class MyApp extends StatelessWidget {
@@ -18,7 +18,7 @@ class MyApp extends StatelessWidget {
       );
     }
 }
-
+```
 
 2. Child: utilizado para definir um único widget como "filho" de um widget "pai".
 ```
