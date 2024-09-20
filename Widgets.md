@@ -235,7 +235,7 @@ const Row(
 )
 ```
 
-12. Botão utilizado juntamente com a função de levar para site externo, com o comando Launch.  
+12. Launch: botão utilizado juntamente com a função de levar para site externo, com o comando Launch.  
   
 ```
   SizedBox(height: 60, width: 10,), 
