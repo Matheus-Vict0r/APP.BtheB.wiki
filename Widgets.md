@@ -21,7 +21,7 @@ class MyApp extends StatelessWidget {
 
 
 2. Child: utilizado para definir um único widget como "filho" de um widget "pai".
-
+```
 Widget meuLayoutWidget() {
       return Row(
         children: [
@@ -32,10 +32,10 @@ Widget meuLayoutWidget() {
         ],
       );
     }
-
+```
 
 3. Children: utilizado para definir uma lista de widgets.
-
+```
 Widget meuLayoutWidget() {
       return Column(
         children: [
@@ -46,10 +46,10 @@ Widget meuLayoutWidget() {
         ],
       );
     }
-
+```
 
 4. Image e Container juntos com a Fit -  A imagem dentro do Container é exibida em tela cheia, cobrindo toda a área disponível na tela do dispositivo. A propriedade "fit" da "DecorationImage" é configurada como "BoxFit.cover", o que significa que a imagem será redimensionada de forma proporcional para preencher completamente a área do Container, garantindo que não haja espaços em branco e mantendo a proporção original da image
-
+```
 dart
 
 import 'package:flutter/material.dart';
@@ -82,7 +82,7 @@ class ImagemTelaCheia extends StatelessWidget {
   }
 
 }
-
+```
 
 Vai conter na Página: HOME.
 
@@ -90,7 +90,7 @@ Vai conter na Página: HOME.
 
 
 5. ImageButton - O widget ImageButton no Flutter é uma maneira de criar um botão que exibe uma imagem em vez de texto. Ele permite que você associe uma ação a ser executada quando a imagem do botão é pressionada.
-
+```
 dart
 
 import 'package:flutter/material.dart';
@@ -133,13 +133,13 @@ class ImageButtonExample extends StatelessWidget {
 } 
 
 
-
+```
 Vai conter na Página: EM TODAS ELAS.
 
 
 
 6. Text – O widget Text no Flutter é utilizado para exibir um texto na interface do aplicativo. Ele permite que você personalize o estilo, tamanho, cor e alinhamento do texto de acordo com as necessidades do design
-
+```
 dart
 
 import 'package:flutter/material.dart';
@@ -176,12 +176,12 @@ class TextExample extends StatelessWidget {
   }
 
 }
-
+```
 Vai conter na Página: EM TODAS ELAS.
 
 
 7. ButtonStyle: define o estilo de um botão, determinando sua cor, borda etc.
-
+```
 ElevatedButton(
                   onPressed: () {
                     // Add your onPressed code here!
@@ -192,7 +192,7 @@ ElevatedButton(
                           AppColors.SecondaryColor),
                       foregroundColor: MaterialStateProperty.all<Color>(
                           AppColors.PrimaryColor))),
-
+```
 
 8. BottomNavigation: barra de navegação na parte inferior da tela, usada para ir de uma tela/ secao para outra.\
 ```      
