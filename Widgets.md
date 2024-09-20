@@ -194,34 +194,34 @@ ElevatedButton(
                           AppColors.PrimaryColor))),
 
 
-8. BottomNavigation: barra de navegação na parte inferior da tela, usada para ir de uma tela/ secao para outra.
-              
+8. BottomNavigation: barra de navegação na parte inferior da tela, usada para ir de uma tela/ secao para outra.\
+```      
 const BottomNavigationBarItem({  
     @required this.icon,  
     this.title,  
     Widget activeIcon,  
     this.backgroundColor,  
   })   
-
+```
 
 9. MainAligment: utilizado para alinhar os widget "filhos" em relação ao eixo do widget "pai".
-
+```
 Align(
   alignment: Alignment.centerRight,
   child: Text("widget"),
 )
-
+```
 10. IconButton: botão em formato de ícone, podendo adicionar funções para ele ao ser pressionado.
-
+```
 IconButton(
   icon: const Icon(Icons.favorite, size: 72),
   onPressed: () {
     // ...
   },
 ),
-
+```
 11. Icon: exibe um ícone na aplicação, comumente um ícone importado por quem está desenvolvendo a aplicação.
-
+```
 const Row(
   mainAxisAlignment: MainAxisAlignment.spaceAround,
   children: <Widget>[
@@ -233,6 +233,7 @@ const Row(
     ),
   ],
 )
+```
 
 12. Botão utilizado juntamente com a função de levar para site externo. com o Launch  
   
