@@ -63,3 +63,5 @@ Tela com um ícone da localização que ao clicar redireciona para um mapa inter
 
                                                             BUTTON PARA LINK EXTERNO                                             
 Na tela que já continha o button de "História", foi criado outro que leva o usuário diretamente para a página do Instagram do Beco do Batman, que é o tema do APP.  
+
+--AVISO P/ PROFESSORA: Nao foi possível tirar print da tela com o botao para link externo, por conta de um erro com o vscode.
